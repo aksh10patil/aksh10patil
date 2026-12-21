@@ -6,4 +6,8 @@ Full Stack Engineer · AI Engineer @ Stealth 🇨🇭
 
 ---
 
+### Stack
 
+**Design** — React, Next.js, TypeScript, Tailwind CSS, Framer Motion, GSAP
+
+**AI** — OpenAI, Anthropic, Gemini
