@@ -1,6 +1,6 @@
 # Rajdeep Patil
 
-Full Stack Engineer · Founding Engineer @ [Klosr]
+Full Stack Engineer · Founding Engineer @ Stealth
 
 [Portfolio](https://www.rajdeep.ch/) · [LinkedIn](https://linkedin.com/in/rajdeeppatil2021) · [Email](mailto:rajdeeppatilcs@gmail.com) · [GitHub](https://github.com/aksh10patil) · [X](https://x.com/awxshhhh) · [YouTube](https://youtube.com/@axshcodes)
 
